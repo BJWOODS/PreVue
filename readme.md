@@ -4,11 +4,11 @@
 
 PreVue is a proof-of-concept astronomy interface designed to reduce fragmentation during early exploratory analysis. It combines navigable sky context, synchronized Pan-STARRS 2 `grizy` image views, catalog previews, derived photometry and SED-style summaries, and LLM-guided generation of additional comparison windows in one workspace.
 
-## Teaser Figure
+## Workflow Figure
 
-[View the PreVue workflow teaser](./prevue_teaser.pdf)
+[View the PreVue workflow figure](./prevue_teaser.pdf)
 
-The teaser illustrates the core workflow: users select a sky region, compare synchronized multi-band views and derived summaries, inspect magnified regions, and request additional comparison views through natural-language prompts.
+The workflow figure illustrates the core workflow: users select a sky region, compare synchronized multi-band views and derived summaries, inspect magnified regions, and request additional comparison views through natural-language prompts.
 
 ## Core Features
 
