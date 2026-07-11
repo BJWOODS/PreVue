@@ -6,9 +6,11 @@ PreVue is a proof-of-concept astronomy interface designed to reduce fragmentatio
 
 ## Workflow Figure
 
-[View the PreVue workflow figure](./prevue_teaser.pdf)
+![PreVue workflow figure](./prevue_teaser.png)
 
-The workflow figure illustrates the core workflow: users select a sky region, compare synchronized multi-band views and derived summaries, inspect magnified regions, and request additional comparison views through natural-language prompts.
+[View the full-resolution PDF](./prevue_teaser.pdf)
+
+The teaser illustrates the core workflow: users select a sky region, compare synchronized multi-band views and derived summaries, inspect magnified regions, and request additional comparison views through natural-language prompts.
 
 ## Core Features
 
